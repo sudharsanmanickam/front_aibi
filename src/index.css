@@ -1,0 +1,48 @@
+/* 1. THE COLOR LOCK - This makes the white 'under-layer' invisible */
+html, 
+body, 
+#root, 
+div {
+  background-color: #020617 !important;
+  margin: 0 !important;
+  padding: 0;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* 2. SPECIFIC COMPONENT OVERRIDES */
+
+/* AppBar / Navbar Fix */
+header, 
+.MuiAppBar-root, 
+.MuiPaper-root {
+  background-image: none !important; /* Kills the MUI elevation gradient */
+  box-shadow: none !important;
+  border-bottom: none !important;
+}
+
+/* Table and Table Cell Fix */
+.MuiTableCell-root {
+  border-bottom: none !important;
+}
+
+/* 3. INPUT FIELD FIX */
+/* This ensures the search/query box doesn't have a focus border */
+input {
+  outline: none !important;
+  border: none !important;
+  background-color: #0f172a !important; /* Slightly lighter for the input */
+}
+
+/* 4. LAYOUT GAPS */
+/* This forces the flex container in App.js to have zero space between items */
+div[style*="display: flex"] {
+  gap: 0 !important;
+}
+
+/* 5. THE SCROLLBAR */
+/* Sometimes the browser reserves a white 'gutter' for the scrollbar */
+::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+}
